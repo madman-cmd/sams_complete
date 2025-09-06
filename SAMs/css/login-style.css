@@ -1,0 +1,136 @@
+/* Global Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Page Wrapper */
+.page-wrapper {
+  width: 100%;
+  max-width: 1700px;
+  height: 90vh;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Login Container */
+.login-container {
+  display: flex;
+  height: 100%;
+  flex-direction: row;
+}
+
+/* Left Branding Panel */
+.left-panel {
+  flex: 2 2 auto;
+  background: url('../image/background.jfif') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2.5rem;
+  color: white;
+}
+
+.logo {
+  width: 180px;
+  display: block;
+  margin: 0 auto 1.5rem auto;
+}
+
+/* Branding Text */
+.branding h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.branding p {
+  font-size: 1rem;
+  text-align: center;
+  opacity: 0.85;
+  line-height: 1.5;
+}
+
+/* Right Login Panel */
+.right-panel {
+  flex: 0 0 420px;
+  padding: 2.5rem;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Header */
+.login-header h1 {
+  color: #000000;
+  font-size: 2.3rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  padding: 0;
+  line-height: 1.2;
+  margin: 0 0 1rem 0;
+}
+
+.separator {
+  border: none;
+  border-top: 2px solid #eb0a0a;
+  margin-bottom: 2rem;
+}
+
+/* Login Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-form input {
+  padding: 0.75rem;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.login-form button {
+  background-color: #C30F16;
+  color: white;
+  padding: 1rem;
+  font-size: 1.25rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #a20c12;
+}
+.login-form label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+.login-form input {
+  margin-bottom: 1rem; /* Space after each input */
+}
+.alert-error {
+  background-color: #fde8ea;
+  color: #b00020;
+  border: 1px solid #f5bcbc;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}

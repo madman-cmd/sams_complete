@@ -1,0 +1,263 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  padding-bottom: 5rem;
+}
+
+.wrapper {
+  width: 90%;
+  margin: 2rem auto 5rem auto;
+  display: flex;
+  gap: 2rem;
+}
+
+.left-panel, .right-panel {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.left-panel {
+  width: 30%;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.right-panel {
+  width: 70%;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+button {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1rem;
+  background-color: #d40000;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #b00a0a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th {
+  background-color: #a41414;
+  color: white;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+}
+
+td {
+  padding: 0.6rem;
+  border: 1px solid #ddd;
+  font-size: 0.9rem;
+}
+
+a.go-back {
+  position: absolute;
+  bottom: -100px;
+  right: 110px;
+  background: #a41818;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a.go-back:hover {
+  background: #555;
+}
+
+a {
+  color: #d32f2f;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+:root {
+  --brand-red: #b22222;
+  --brand-red-dark: #a11c1c;
+  --text-light: #fff;
+  --gap: 1rem;
+}
+
+.dashboard-header {
+  grid-column: 1 / -1;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--brand-red);
+  color: var(--text-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--gap) calc(var(--gap) * 2);
+  border-bottom: 3px solid var(--brand-red-dark);
+  margin-bottom: 2rem;
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+  font-size: 1.1rem;
+}
+
+.site-logo {
+  height: 50px;
+}
+
+.site-title {
+  font-size: 1.5rem;
+}
+
+.user-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info {
+  font-size: 1.1rem;
+  text-align: right;
+}
+.user-dropdown {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+}
+
+.dropdown-icon {
+  font-size: 0.7rem;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #ecf0f1;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  display: none;
+  z-index: 100;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: #34495e;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background-color: #bdc3c7;
+}
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+  height: 32px; /* reduce height */
+  padding: 0.3rem 0.5rem; /* tighter spacing */
+  font-size: 0.85rem; /* slightly smaller text */
+}
+.borrow-reminder {
+  margin-top: 2rem;
+  padding: 1rem 1.5rem;
+  background-color: #fff8e1;
+  border-left: 5px solid #fbc02d;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #5d4037;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.borrow-reminder strong {
+  color: #e65100;
+}
+.borrow-header {
+  text-align: center;
+  margin: 2rem auto 3rem auto; /* Adds extra space below */
+  max-width: 1200px;
+  padding: 0 1rem;
+}
+
+.borrow-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.borrow-header hr {
+  margin: 10px auto;
+  border: none;
+  border-top: 1px solid #c83535;
+  width: 60%;
+}
+
+.borrow-header p {
+  font-size: 14px;
+  color: #666;
+  margin-top: 0.5rem;
+}
+.inventory-separator {
+  border: none;
+  height: 2px;
+  background-color: #c00e0e;
+  width: 800px;
+  margin: 0 auto 1rem auto;
+}

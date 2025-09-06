@@ -1,0 +1,427 @@
+.metrics-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.metric-card {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.metric-card h3 {
+  margin: 0;
+  font-size: 1  rem;
+  color: #333;
+}
+
+.metric-card p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0.5rem 0 0;
+}
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 2000px;
+  margin: 0 auto;
+}
+
+.left-panel {
+  flex: 1;
+  max-width: 300px;
+}
+
+.right-panel {
+  flex: 3;
+  min-width: 1200px;
+}
+.left-panel, .right-panel {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+.outer-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem;
+  box-sizing: border-box;
+  background-color: #f9fafb; /* optional for contrast */
+}
+.dashboard-container {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  max-width: 1700px;
+  width: 100%;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.separator {
+  border: none;
+  border-top: 2px solid #a51e1e;
+  margin: 1rem 0;
+  background-color: #a51e1e;
+}
+.borrow-requests {
+  margin-top: 1rem;
+}
+
+.borrow-requests h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.borrow-requests table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+  box-shadow: 0 0 4px rgba(0,0,0,0.05);
+}
+
+.borrow-requests thead {
+  background-color: #f3f4f6;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.borrow-requests th,
+.borrow-requests td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.borrow-requests tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.borrow-requests td:last-child {
+  white-space: nowrap;
+}
+
+.borrow-requests button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 4px;
+}
+
+.borrow-requests button[name="action"][value="Approved"] {
+  background-color: #10b981;
+  color: white;
+}
+
+.borrow-requests button[name="action"][value="Approved"]:hover {
+  background-color: #059669;
+}
+
+.borrow-requests button[name="action"][value="Rejected"] {
+  background-color: #ef4444;
+  color: white;
+}
+
+.borrow-requests button[name="action"][value="Rejected"]:hover {
+  background-color: #dc2626;
+}
+.borrow-requests button[name="action"][value="Pending"] {
+  background-color: #3b82f6;
+  color: white;
+}
+.rejected-row {
+    background-color: #fff3cd;
+}
+
+.status-badge {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-badge.pending {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-badge.rejected {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    text-align: center;
+    min-width: 80px;
+}
+
+.status-badge.pending {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.status-badge.approved {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.status-badge.rejected {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.status-badge.returned {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+.status-badge.flagged {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+    font-weight: bold;
+}
+
+.btn-info {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+}
+/* === Staff Dashboard Design Enhancements === */
+
+/* Global font + background */
+body {
+  font-family: "Inter", "Roboto", sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Panels */
+.right-panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Welcome Box */
+.welcome-box h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.welcome-box p {
+  color: #666;
+  font-size: 14px;
+}
+.separator {
+  border: none;
+  border-top: 2px solid #eee;
+  margin: 10px 0 20px;
+}
+
+/* ===== UNIFIED TABLE STYLING ===== */
+.return-review-table,
+.borrow-review-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin: 1.5rem 0;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.return-review-table th,
+.borrow-review-table th {
+  background: #f0f2f5;
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+  border-bottom: 2px solid #ddd;
+  color: #333;
+}
+
+.return-review-table td,
+.borrow-review-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+.return-review-table tr:hover,
+.borrow-review-table tr:hover {
+  background: #fafafa;
+}
+
+.rejected-row {
+  background-color: #fff8e6 !important;
+}
+
+/* ===== STATUS BADGES ===== */
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  min-width: 80px;
+}
+
+.status-badge.pending {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.status-badge.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.status-badge.approved {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 2px;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-success { 
+  background: #28a745; 
+  color: #fff; 
+}
+.btn-success:hover { 
+  background: #218838; 
+  transform: translateY(-1px);
+}
+
+.btn-info { 
+  background: #17a2b8; 
+  color: #fff; 
+}
+.btn-info:hover { 
+  background: #138496; 
+  transform: translateY(-1px);
+}
+
+.btn-warning { 
+  background: #ffc107; 
+  color: #212529; 
+}
+.btn-warning:hover { 
+  background: #e0a800; 
+  transform: translateY(-1px);
+}
+
+.btn-danger { 
+  background: #dc3545; 
+  color: #fff; 
+}
+.btn-danger:hover { 
+  background: #c82333; 
+  transform: translateY(-1px);
+}
+
+.btn-dark { 
+  background: #343a40; 
+  color: #fff; 
+}
+.btn-dark:hover { 
+  background: #23272b; 
+  transform: translateY(-1px);
+}
+
+.btn-sm { 
+  font-size: 12px; 
+  padding: 6px 12px; 
+}
+
+/* ===== TABLE CELL ALIGNMENT ===== */
+.borrow-review-table td,
+.return-review-table td {
+  vertical-align: middle;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .return-review-table,
+  .borrow-review-table {
+    font-size: 12px;
+  }
+  
+  .return-review-table th,
+  .return-review-table td,
+  .borrow-review-table th,
+  .borrow-review-table td {
+    padding: 8px;
+  }
+  
+  .btn {
+    padding: 6px 12px;
+    font-size: 11px;
+    margin: 1px;
+  }
+  
+  .status-badge {
+    padding: 4px 8px;
+    font-size: 11px;
+    min-width: 70px;
+  }
+}
+.transaction-button {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.btn-transaction {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #d41111;  /* adjust to your theme */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-transaction:hover {
+  background: #0056b3;
+}

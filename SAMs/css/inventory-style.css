@@ -1,0 +1,266 @@
+:root {
+  --brand-red: #b22222;
+  --brand-red-dark: #a11c1c;
+  --text-light: #fff;
+  --gap: 1rem;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Header */
+.dashboard-header {
+  grid-column: 1 / -1;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--brand-red);
+  color: var(--text-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--gap) calc(var(--gap) * 2);
+  border-bottom: 3px solid var(--brand-red-dark);
+  margin-bottom: 2rem;
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+  font-size: 1.1rem;
+}
+
+.site-logo {
+  height: 50px;
+}
+
+.site-title {
+  font-size: 1.5rem;
+}
+
+.user-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info {
+  font-size: 1.1rem;
+  text-align: right;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+}
+
+.dropdown-icon {
+  font-size: 0.7rem;
+}
+
+.user-dropdown {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #ecf0f1;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  display: none;
+  z-index: 100;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: #34495e;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background-color: #bdc3c7;
+}
+
+/* Inventory Layout */
+.inventory-container {
+  max-width: 1500px;
+  margin: 60px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.inventory-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+}
+
+.search-input,
+.filter-dropdown {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  border: 1px solid #dfe6e9;
+  border-radius: 6px;
+  overflow: hidden;
+  table-layout: auto;
+}
+
+.inventory-table th {
+  background-color: #ecf0f1;
+  color: #5e3434;
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid #dfe6e9;
+  table-layout: auto;
+}
+
+.inventory-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #ecf0f1;
+  color: #502c2c;
+}
+
+/* Status Pills */
+.status-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.status-Available { background-color: #27ae60; }
+.status-Borrowed { background-color: #c0392b; }
+.status-Maintenance { background-color: #f1c40f; color: #333; }
+.status-Damaged { background-color: #7f8c8d; }
+
+/* Pagination */
+.pagination-controls {
+  margin-top: 2rem;
+  text-align: center;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pagination-controls a {
+  padding: 6px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  background: #ecf0f1;
+  color: #333;
+}
+
+.pagination-controls a.active {
+  background: #3498db;
+  color: #fff;
+}
+
+/* Go Back Button */
+.dashboard-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.go-back-wrapper {
+  text-align: right;
+  width: 100%;
+}
+
+.go-back-btn {
+  margin-top: 1rem;
+  background: #ecf0f1;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s ease;
+}
+
+.go-back-btn:hover {
+  background: #d0d7de;
+}
+
+/* Responsive Tweak */
+@media (max-width: 600px) {
+  .dashboard-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .go-back-wrapper {
+    text-align: left;
+  }
+}
+.inventory-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.inventory-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 0.5rem;
+}
+
+.inventory-separator {
+  border: none;
+  height: 2px;
+  background-color: #c00e0e;
+  width: 100  0px;
+  margin: 0 auto 1rem auto;
+}
+
+.inventory-description {
+  font-size: 1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}

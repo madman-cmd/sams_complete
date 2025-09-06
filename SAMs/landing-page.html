@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TCC Portal Landing</title>
+  <link rel="stylesheet" href="css/landing-style.css">
+</head>
+<body>
+<div class="page-wrapper">
+  <div class="landing-container">
+    <div class="left-panel">
+      <img src="image/tcc.jpg" alt="TCC Campus">
+    </div>
+    <div class="right-panel">
+    <img src="image/logo.png" alt="TCC Logo" class="logo-img">
+      <h1>Welcome to TCC: SAMs</h1>
+      <p>All your campus operations, united. Borrowing, tracking, and access streamlined into one seamless system. Fast. Reliable. Redefined
+</p>
+      <a href="login.php" class="login-btn">Get Started</a>
+    </div>
+  </div>
+</div>
+</body>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const form = document.querySelector("form");
+    if (!form) {
+      console.warn("⚠️ Form not found on landing page.");
+    } else {
+      console.log("✅ Form detected:", form);
+    }
+  });
+</script>
+</html>
